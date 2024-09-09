@@ -1,3 +1,11 @@
 The overall syntax of a conversion specification is:
 
            %[$][flags][width][.precision][length modifier]conversion
+
+https://42born2code.slack.com/archives/CMX2R5JSW/p1575201325395300?thread_ts=1575201325.395300&cid=CMX2R5JSW
+
+https://42born2code.slack.com/archives/CMX2R5JSW/p1640514630279700?thread_ts=1640514630.279700&cid=CMX2R5JSW
+
+https://42born2code.slack.com/archives/CMX2R5JSW/p1701861257873009?thread_ts=1701861257.873009&cid=CMX2R5JSW
+
+https://42born2code.slack.com/archives/C04C5N7EWS2/p1702050889703839?thread_ts=1702050889.703839&cid=C04C5N7EWS2
