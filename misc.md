@@ -8,9 +8,7 @@ The + and ' ' flags are mutually exclusive:
 
     If both are specified, the '+' flag takes precedence and the ' ' flag is ignored.
 
-    c
-
-printf("%+ d", 42);  // Output: +42 (space ignored)
+    printf("%+ d", 42);  // Output: +42 (space ignored)
 
 https://42born2code.slack.com/archives/CMX2R5JSW/p1575201325395300?thread_ts=1575201325.395300&cid=CMX2R5JSW
 
