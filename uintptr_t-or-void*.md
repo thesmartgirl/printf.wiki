@@ -23,10 +23,3 @@ When dealing with pointers and their values in C, choosing between `uintptr_t` a
 - **If you are working with actual pointers**, such as passing memory addresses around or dereferencing them, then `void *` is the better choice. It provides clarity and ensures that the pointer's semantic meaning is preserved.
   
 - **If you need to perform pointer arithmetic, store a pointer as a numeric value, or cast between pointers and integers**, then `uintptr_t` is preferable. It gives you an explicit way to treat the pointer as a raw address.
-
-### In Context of `%p` (Pointer Printing):
-For printing a pointer in formats like `%p`, using `void *` is generally better because:
-- `%p` expects a `void *`.
-- It's clear you're dealing with a pointer, and it aligns with how C expects pointer types.
-
-In contrast, `uintptr_t` is useful for internal representation but not necessary for standard pointer usage like printing with `%p`.
